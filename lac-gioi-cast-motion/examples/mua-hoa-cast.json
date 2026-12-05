@@ -1,0 +1,24 @@
+{
+  "name": "Hỏa Điệp · Mưa hoa lửa",
+  "durationMs": 920,
+  "frames": [
+    {"pose":"ready","durationMs":80},
+    {"pose":"gather","durationMs":95},
+    {"pose":"charge","durationMs":125},
+    {"pose":"open-palm","durationMs":100},
+    {"pose":"hold-reach","durationMs":90},
+    {"pose":"recoil","durationMs":110},
+    {"pose":"withdraw","durationMs":120},
+    {"pose":"recover","durationMs":110},
+    {"pose":"stand","durationMs":90}
+  ],
+  "events": {
+    "anticipation": 0,
+    "release": 300,
+    "impact": 490,
+    "recover": 720
+  },
+  "anchors": {
+    "release":{"name":"hand","x":42,"y":-43}
+  }
+}

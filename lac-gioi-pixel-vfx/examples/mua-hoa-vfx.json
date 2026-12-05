@@ -1,0 +1,28 @@
+{
+  "name": "Mưa hoa lửa",
+  "durationMs": 1200,
+  "events": {
+    "anticipation": 0,
+    "release": 300,
+    "impact": 490,
+    "recover": 720
+  },
+  "layers": [
+    {"id":"floor-seal","cue":"anticipation","offsetMs":0,"durationMs":580,"anchor":"caster","plane":"ground","blend":"normal","tier":"core","maxInstances":1},
+    {"id":"engraved-runes","cue":"anticipation","offsetMs":35,"durationMs":470,"anchor":"caster","plane":"ground","blend":"normal","tier":"standard","maxInstances":8},
+    {"id":"wind-inlet","cue":"anticipation","offsetMs":20,"durationMs":350,"anchor":"caster","plane":"behind","blend":"normal","tier":"standard","maxInstances":3},
+    {"id":"orbit-petals","cue":"anticipation","offsetMs":40,"durationMs":320,"anchor":"hand","plane":"behind","blend":"normal","tier":"standard","maxInstances":12},
+    {"id":"hand-core","cue":"release","offsetMs":-180,"durationMs":220,"anchor":"hand","plane":"front","blend":"additive","tier":"core","maxInstances":1},
+    {"id":"finger-glint","cue":"release","offsetMs":-55,"durationMs":90,"anchor":"hand","plane":"front","blend":"additive","tier":"high","maxInstances":4},
+    {"id":"release-ribbon","cue":"release","offsetMs":0,"durationMs":280,"anchor":"hand","plane":"front","blend":"normal","tier":"core","maxInstances":2},
+    {"id":"petal-volley","cue":"release","offsetMs":0,"durationMs":475,"anchor":"projectile","plane":"front","blend":"normal","tier":"core","maxInstances":12},
+    {"id":"ember-streaks","cue":"release","offsetMs":30,"durationMs":375,"anchor":"projectile","plane":"front","blend":"additive","tier":"high","maxInstances":18},
+    {"id":"contact-bloom","cue":"impact","offsetMs":0,"durationMs":115,"anchor":"impact","plane":"front","blend":"normal","tier":"core","maxInstances":1},
+    {"id":"shock-ring","cue":"impact","offsetMs":12,"durationMs":270,"anchor":"impact","plane":"ground","blend":"normal","tier":"core","maxInstances":1},
+    {"id":"ground-dust","cue":"impact","offsetMs":25,"durationMs":380,"anchor":"impact","plane":"ground","blend":"normal","tier":"standard","maxInstances":8},
+    {"id":"spinning-fragments","cue":"impact","offsetMs":45,"durationMs":390,"anchor":"impact","plane":"front","blend":"normal","tier":"standard","maxInstances":16},
+    {"id":"hot-motes","cue":"impact","offsetMs":80,"durationMs":390,"anchor":"impact","plane":"front","blend":"additive","tier":"high","maxInstances":14},
+    {"id":"falling-petals","cue":"recover","offsetMs":0,"durationMs":460,"anchor":"impact","plane":"behind","blend":"normal","tier":"standard","maxInstances":12},
+    {"id":"fading-seal","cue":"recover","offsetMs":30,"durationMs":420,"anchor":"impact","plane":"ground","blend":"normal","tier":"high","maxInstances":1}
+  ]
+}
